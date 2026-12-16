@@ -1,0 +1,223 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FileMaster | Tahir</title>
+
+    <meta name="author" content="Tahir">
+    <meta name="description" content="FileMaster - Online PDF, Word and Image Converter by Tahir">
+    <meta name="application-name" content="FileMaster">
+    <link rel="canonical" href="https://filemaster.tahir.com">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        .owner-name {
+            margin-left: auto;
+            margin-right: 20px;
+            font-size: 22px;
+            font-weight: 900;
+            letter-spacing: 3px;
+            white-space: nowrap;
+        }
+
+        @media (max-width: 600px) {
+            .owner-name {
+                font-size: 17px;
+                letter-spacing: 2px;
+                margin-right: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <div class="logo">
+            <span class="logo-icon">📁</span>
+            FileMaster
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#tools">Tools</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <!-- Colourful Owner Name -->
+        <div class="owner-name">
+            <span style="color: green;">T</span><span style="color: red;">A</span><span style="color: orange;">H</span><span style="color: deeppink;">I</span><span style="color: blue;">R</span>
+        </div>
+
+        <button class="nav-button"
+            onclick="document.getElementById('fileInput').click()">
+            Upload File
+        </button>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="badge">YOUR COMPLETE FILE CONVERTER</span>
+
+            <h1>
+                All Your File Conversions
+                <span>In One Place</span>
+            </h1>
+
+            <p>
+                Convert PDF, Word and Images quickly and easily.
+                Upload your file and choose the conversion tool you need.
+            </p>
+
+            <button class="primary-button"
+                onclick="document.getElementById('fileInput').click()">
+                Choose Your File ↑
+            </button>
+
+            <p class="small-text">
+                Simple • Fast • Easy to Use
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Upload Section -->
+    <section class="upload-section">
+
+        <div class="upload-box" id="dropArea">
+
+            <div class="upload-icon">☁️</div>
+
+            <h2>Upload Your File</h2>
+
+            <p>Drag and drop your file here or browse from your computer.</p>
+
+            <input type="file" id="fileInput" hidden>
+
+            <button class="upload-button"
+                onclick="document.getElementById('fileInput').click()">
+                Browse Files
+            </button>
+
+            <p id="fileName">No file selected</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Tools Section -->
+    <section class="tools-section" id="tools">
+
+        <div class="section-heading">
+
+            <span class="badge">OUR FEATURES</span>
+
+            <h2>Choose Your Conversion Tool</h2>
+
+            <p>Select the tool you want to use.</p>
+
+        </div>
+
+
+        <div class="tools-container">
+
+            <div class="tool-card">
+                <div class="tool-icon">📕</div>
+                <h3>PDF to Word</h3>
+                <p>Convert PDF documents into editable Word files.</p>
+                <button onclick="selectTool('PDF to Word')">Convert Now →</button>
+            </div>
+
+
+            <div class="tool-card">
+                <div class="tool-icon">📝</div>
+                <h3>Word to PDF</h3>
+                <p>Convert Word documents into PDF format.</p>
+                <button onclick="selectTool('Word to PDF')">Convert Now →</button>
+            </div>
+
+
+            <div class="tool-card">
+                <div class="tool-icon">🖼️</div>
+                <h3>Image to PDF</h3>
+                <p>Convert your images into a PDF document.</p>
+                <button onclick="selectTool('Image to PDF')">Convert Now →</button>
+            </div>
+
+
+            <div class="tool-card">
+                <div class="tool-icon">📄</div>
+                <h3>PDF to Images</h3>
+                <p>Extract PDF pages and save them as images.</p>
+                <button onclick="selectTool('PDF to Images')">Convert Now →</button>
+            </div>
+
+
+            <div class="tool-card">
+                <div class="tool-icon">🌄</div>
+                <h3>JPG to PNG</h3>
+                <p>Convert JPG images into PNG format.</p>
+                <button onclick="selectTool('JPG to PNG')">Convert Now →</button>
+            </div>
+
+
+            <div class="tool-card">
+                <div class="tool-icon">🎨</div>
+                <h3>PNG to JPG</h3>
+                <p>Convert PNG images into JPG format.</p>
+                <button onclick="selectTool('PNG to JPG')">Convert Now →</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+
+        <h2>Why Choose FileMaster?</h2>
+
+        <p>
+            FileMaster is designed to make document and image conversion
+            simple. It provides different conversion tools through one
+            easy-to-use website.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h3>📁 FileMaster</h3>
+
+        <p>All Your File Conversions In One Place.</p>
+
+        <p>© 2026 FileMaster. All Rights Reserved.</p>
+
+        <p>Website by Tahir</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
+```
